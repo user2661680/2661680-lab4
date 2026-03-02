@@ -1,0 +1,46 @@
+.spinner {
+    /* Your styling */
+    width : 75px;
+    height : 75px;
+    border : 6px solid #ee82ee;
+    border-top: 6px solid #800080;
+    border-radius : 50%;
+    margin : 50px auto;
+    animation: spin 1s linear infinite; /* Required */
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.country-card{
+    background:  #D3D3D3;
+    padding: 20px;
+    margin: 50px;
+    border-radius: 25px;
+
+}
+
+.border-grid {
+    display: grid; 
+    gap: 30px;
+    margin-top : 30px;
+    
+    /* or display: flex */
+    /* Additional layout properties */
+}
+
+.error {
+    color: white;
+    padding : 20px;
+    border-radius : 20px;
+    text-align: center;
+
+    /* error color */;
+    /* Additional styling */
+}
+
+.hidden {
+    display: none;
+}
